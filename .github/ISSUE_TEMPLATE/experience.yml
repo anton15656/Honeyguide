@@ -1,0 +1,38 @@
+name: Tell me how it went
+description: Your first try, or a week with Honeyguide. Good, bad, anything.
+title: "[Experience] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying Honeyguide. Every answer helps, short ones too.
+        Please leave out anything private: names, files, or screenshots that show personal things.
+  - type: textarea
+    id: tried
+    attributes:
+      label: What did you try?
+      description: Which app, and what did you want to learn or do?
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked well?
+  - type: textarea
+    id: not-worked
+    attributes:
+      label: What didn't work, or felt odd?
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you change first?
+  - type: input
+    id: model
+    attributes:
+      label: Which model did you use?
+      placeholder: e.g. Claude Sonnet 5.5, GPT-6.2-Astra, a model in Ollama
+  - type: input
+    id: setup-time
+    attributes:
+      label: How long did it take from download to your first answer?
+      placeholder: e.g. about 5 minutes

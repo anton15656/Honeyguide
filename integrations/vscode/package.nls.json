@@ -1,0 +1,4 @@
+{
+  "displayName": "Honeyguide Bridge",
+  "description": "Connects VS Code with the Mac app Honeyguide: reads what is open and marks lines. Talks only to Honeyguide on this Mac."
+}

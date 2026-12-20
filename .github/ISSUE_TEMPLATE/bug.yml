@@ -1,0 +1,45 @@
+name: Report a problem
+description: Something didn't work, or worked strangely.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Please leave out anything private: names, files, or screenshots that show personal things.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you ask or do, and what did Honeyguide do?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: input
+    id: app
+    attributes:
+      label: In which app?
+      placeholder: e.g. Blender, VS Code, Pages
+  - type: input
+    id: model
+    attributes:
+      label: Which model?
+      placeholder: e.g. Claude Opus 5.5, GPT-6.3-Astra, qwen3-vl in Ollama
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac and macOS version
+      placeholder: e.g. MacBook Air M2, macOS 15.4
+  - type: input
+    id: version
+    attributes:
+      label: Which Honeyguide release?
+      placeholder: e.g. 0.1.1
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: Drag a picture in here. Please check first that it shows nothing private.

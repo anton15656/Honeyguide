@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
+  <Metadata>
+    <Identity Language="en-US" Id="honeyguide-bridge" Version="0.2.0" Publisher="honeyguide" />
+    <DisplayName>Honeyguide Bridge</DisplayName>
+    <Description xml:space="preserve">Connects VS Code with the Mac app Honeyguide: reads what is open and marks lines. Talks only to Honeyguide on this Mac.</Description>
+    <Categories>Other</Categories>
+    <Properties>
+      <Property Id="Microsoft.VisualStudio.Code.Engine" Value="^1.93.0" />
+      <Property Id="Microsoft.VisualStudio.Code.ExtensionKind" Value="ui" />
+    </Properties>
+  </Metadata>
+  <Installation>
+    <InstallationTarget Id="Microsoft.VisualStudio.Code" />
+  </Installation>
+  <Dependencies />
+  <Assets>
+    <Asset Type="Microsoft.VisualStudio.Code.Manifest" Path="extension/package.json" Addressable="true" />
+  </Assets>
+</PackageManifest>

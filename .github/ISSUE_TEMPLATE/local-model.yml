@@ -1,0 +1,56 @@
+name: Report on a local model
+description: You tried Honeyguide with a model that runs on your Mac. Please tell me how it went.
+title: "[Local model] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        I couldn't test local models with a real model on my own Mac, so your report helps a lot. Failures are just as useful as successes.
+  - type: input
+    id: program
+    attributes:
+      label: Which program runs the model?
+      placeholder: e.g. Ollama, LM Studio, llama.cpp server (with its version, if you know it)
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Which model?
+      placeholder: e.g. qwen3-vl:8b, gemma3:12b
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac
+      placeholder: e.g. MacBook Pro M3 Pro, 36 GB, macOS 15.5
+    validations:
+      required: true
+  - type: dropdown
+    id: found
+    attributes:
+      label: Did Honeyguide find the model in Settings by itself?
+      options:
+        - "Yes"
+        - "No, I entered the address myself"
+        - "No, it didn't show up at all"
+  - type: dropdown
+    id: answered
+    attributes:
+      label: Did you get answers?
+      options:
+        - "Yes, with marks on the screen"
+        - "Yes, but the marks were in the wrong places"
+        - "Yes, but text only, no marks"
+        - "No answer, or an error"
+  - type: input
+    id: speed
+    attributes:
+      label: Roughly how long did an answer take?
+      placeholder: e.g. 8 seconds
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Error messages, what worked, what didn't.
