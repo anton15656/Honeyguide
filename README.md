@@ -6,9 +6,13 @@
 
 **Ask about any app on your Mac. Honeyguide points at the answer, right on your screen.**
 
+**Runs on the Claude or ChatGPT plan you already have, or on a free model on your Mac. No new subscription, no API key.**
+
 [Download for macOS](../../releases/latest) · [Get started](#get-started) · [Your data](#your-data) · [Give feedback](../../issues/new/choose)
 
-Free and open source · macOS 15 or later on Apple Silicon · Works with Claude, ChatGPT or a model on your Mac
+Free and open source · macOS 15 or later on Apple Silicon
+
+Not checked by Apple yet, so macOS warns you the first time. [Here's why, and how to check the code yourself.](#why-macos-blocks-honeyguide-the-first-time)
 
 </div>
 
@@ -19,6 +23,8 @@ Free and open source · macOS 15 or later on Apple Silicon · Works with Claude,
 Honeyguide is a small Mac app for people who teach themselves software. Press **Control twice** in any app and type your question. Honeyguide looks at the app you're in and answers right there: it circles the button, draws an arrow to the line, underlines the error, and explains in a few sentences. Or it guides you through a whole task, one step at a time, and checks each step before it shows the next.
 
 It's not a course and not a tutor. You decide what you learn; Honeyguide shows you where things are and how they work.
+
+It's not another AI wrapper that wants a new subscription: Honeyguide has no AI of its own and runs on the plan you already pay for, or on a free model on your Mac.
 
 I'm one person. I had an idea, turned it into a system, and this is the first version I'm sharing. It's a hobby project, early but working. If you know the problem, try it, and please [tell me how it went](#feedback): what worked, what didn't, what you'd change.
 
@@ -99,7 +105,7 @@ Choose the model in Settings. The lists come from `claude`, `codex` and the prog
 
 You need a Mac with Apple Silicon and macOS 15 or later. I've only tested it on macOS 27.
 
-1. **Download** `Honeyguide.zip` from the [latest release](../../releases/latest), open it, and drag **Honeyguide** into your **Applications** folder. Start it from there: after you allow screen recording, it has to restart itself.
+1. **Download** `Honeyguide.zip` from the [latest release](../../releases/latest) and open it. Drag **Honeyguide** into your **Applications** folder **before you start it**, and start it from there: after you allow screen recording, it has to restart itself. Started from Downloads, macOS asks whether Honeyguide may access that folder.
 2. **Open it.** macOS blocks it the first time. [Here's why, and how to open it anyway.](#why-macos-blocks-honeyguide-the-first-time)
 3. **Allow two permissions.** Honeyguide opens a small window next to System Settings and walks you through both. [Why it needs them.](#why-honeyguide-needs-two-permissions)
 4. **Connect a model.** Install and sign in to `claude` or `codex`, or start a program for local models ([see above](#bring-your-own-model)). Settings show what Honeyguide found.
@@ -109,14 +115,14 @@ You need a Mac with Apple Silicon and macOS 15 or later. I've only tested it on 
 
 ### Why macOS blocks Honeyguide the first time
 
-Honeyguide is a hobby project. I built it on my own, I want to see how people like it, and I don't want to spend money on it yet. Apple only checks apps from developers who pay for its developer program (99 USD a year), so macOS blocks Honeyguide the first time you open it.
+Honeyguide is a hobby project. I built it on my own, I want to see how people like it, and I don't want to spend money on it yet. Apple only checks apps from developers who pay for its developer program (99 USD a year), so macOS blocks Honeyguide the first time you open it and warns that it could harm your Mac or your privacy.
+
+I know that warning is off-putting. If you're unsure, read the code first: all of it is here, and [Your data](#your-data) shows what leaves your Mac and where in the code to check it. Once Honeyguide has real users and a community, I'll pay for the developer account, so Apple checks it and the warning goes away.
 
 To open it anyway:
 
 1. Double-click Honeyguide. macOS says it can't check the app. Click **Done**.
 2. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Honeyguide. Confirm with your password.
-
-Not sure about this? Read the code first. All of it is here.
 
 ### Why Honeyguide needs two permissions
 
